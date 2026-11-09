@@ -24,6 +24,6 @@ category: institucional
 ### Kilimanjaro
 
 
-[ENTRAR NA CONVERSA](https://meet.google.com/ryu-hsut-duq)
+[ENTRAR NA CONVERSA](https://meet.google.com/wjh-cbiy-hgz)
 
 > Pode alterar o link no dia 
